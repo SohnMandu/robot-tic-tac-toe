@@ -1,0 +1,6 @@
+_build/
+robot-tictactoe
+*.cmo
+*.cmi
+*.out
+.DS_Store
