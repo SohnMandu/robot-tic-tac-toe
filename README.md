@@ -4,6 +4,8 @@ A 3D robot arm that plays tic-tac-toe. Instead of just drawing an O or an X,
 the robot picks each mark up from a supply cell, swings it over the board,
 and drops it in place, animating every joint along the way.
 
+![You (O) beating the computer (X) in four moves](docs/demo.gif)
+
 Written in OCaml, built around the module system (signatures and functors),
 with all 3D rendering done by hand on top of the 2D `Graphics` library.
 
